@@ -9,13 +9,15 @@ Notes on the code can be found alongside it in the jupyter notebooks. Note that 
 The random seed: "2026" has been used throughout to make results reproducible.
 
 ## Code Description
-**code** 
+**code**: 
  - model_selection_cnn.ipynb: notebook with code and results for CNN network.
  - model_selection_gb.ipynb: notebook with code and results for gradient boosting network.
  - model_selection_mlp.ipynb: notebook with code and results for MLP network.
  - network_classes.py - python file with class for gradient boost network
 
-**figures** - folder with results in form of figures
+**figures**: folder with results in form of figures
+
+**FYS_STK3155_P3.pdf**: pdf-file of report
 
 **requirements.txt**: contain all required packages needed for this project.
 
